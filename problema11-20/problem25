@@ -1,0 +1,9 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+
+//achar o index do primeiro numero da sequencia de fibonacci que contem 1000 digitos
+
+int main (){
+    
+}

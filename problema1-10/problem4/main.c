@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-//verificar se um numero e palindromo usando 2 pointers
+//verificar se um numero e palindromo usando 2 pointeiros
 
 void palidromo();
     if(); {

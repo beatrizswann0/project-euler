@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <math.h>
 
 int main(void){
     int num = 2;
@@ -17,6 +18,6 @@ int main(void){
         }
         num++;
 }
-printf("%d", num);
+printf("%d", num - 1);
 return 0;
 }
